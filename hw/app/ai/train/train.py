@@ -563,7 +563,8 @@ def main() -> None:
             torch.cuda.empty_cache()
         if dist.main:
             finish(args, run, meta, dist.world)
-            time.sleep(max(0.0, run["last_log"] + wait_s - time.time()))
+            hw.hold_capture()
+            time.sleep(wait_s)
     except BaseException:
         if dist.main:
             hw.set_phase("setup")  # ไม่ให้ช่วง train เดินต่อโดยไม่มีการเทรน
