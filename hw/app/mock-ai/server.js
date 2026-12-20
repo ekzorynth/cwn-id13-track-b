@@ -53,6 +53,8 @@ http.createServer((req, res) => {
   req.on('end', () => {
     const name = decodeName(req.headers['x-item-name']);
     const lower = name.toLowerCase();
+    // slow1 = ครั้งแรกตอบช้ากว่า timeout 60 วินาทีของ Dispatcher ใช้ทดสอบ G5
+    const delay = lower.includes('slow1') && Number(req.headers['x-attempt'] || 1) === 1 ? 70_000 : DELAY;
     setTimeout(() => {
       if (lower.includes('poison')) return send(res, 500, { error: 'poison' });
       if (lower.includes('fail2')) {
@@ -60,7 +62,9 @@ http.createServer((req, res) => {
         if (!Number.isFinite(attempt)) { attempt = (seen.get(name) || 0) + 1; seen.set(name, attempt); }
         if (attempt <= 2) return send(res, 500, { error: 'fail2', attempt });
       }
-      send(res, 200, completion(name));
-    }, DELAY);
+      const out = completion(name);
+      if (lower.includes('badjson')) out.choices[0].message.content = 'invoice total is 107'; // โมเดลตอบไม่เป็น JSON
+      send(res, 200, out);
+    }, delay);
   });
 }).listen(PORT, '0.0.0.0', () => console.log(`mock-ai listening on ${PORT}`));

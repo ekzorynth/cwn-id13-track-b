@@ -1,0 +1,42 @@
+// ค่าที่ต่างกันของแต่ละโจทย์ · fixtures = [รหัส, ชื่อไฟล์, ความสูงภาพ, ผลที่คาด] ตาม docs/TEST-DATA.md
+export const T = {
+  tag: "hw-13b-ougysy",
+  name: "InvoiceFlow",
+  endpoint: "/v1/chat/completions",
+  ok: "n10000_v700_g10700_m0",
+  warn: "n10000_v700_g10700_m1",
+  alert: "n10000_v700_g10702_m0",
+  invalid: "n10000_v700_g0_m0",
+  db: "invoiceflow",
+  red: [[107, 27, "79.9", "red"], [4, 1, "80.0", "none"], [109, 27, "80.1", "none"], [323, 81, "80.0", "none"]],
+  fixtures: [
+    ["TC-R1-1", "n10000_v700_g10700_m0", 640, "OK"],
+    ["TC-R1-2", "n10000_v700_g10701_m0", 640, "OK"],
+    ["TC-R1-3", "n10000_v700_g10702_m0", 640, "ALERT"],
+    ["TC-R1-4", "n10000_v700_g10698_m0", 640, "ALERT"],
+    ["TC-R2-1", "n934579_v65420_g999999_m0", 640, "OK"],
+    ["TC-R2-2", "n934579_v65421_g1000000_m0", 640, "WARN"],
+    ["TC-R2-3", "n934579_v65422_g1000001_m0", 640, "WARN"],
+    ["TC-R3-1", "n10000_v700_g10700_m0", 640, "OK"],
+    ["TC-R3-2", "n10000_v700_g10700_m1", 640, "WARN", {"invoice_no": null, "invoice_date": "MOCK"}],
+    ["TC-R3-3", "n10000_v700_g10700_m2", 640, "ALERT"],
+    ["TC-R4-1", "n0_v0_g0_m0", 640, "INVALID"],
+    ["TC-R4-2", "n1_v0_g1_m0", 640, "OK"],
+    ["TC-R4-3", "n2_v0_g2_m0", 640, "OK"],
+    ["TC-PRI-1", "n934579_v65421_g1000000_m2", 640, "ALERT"],
+    ["TC-PRI-2", "n10000_v700_g0_m2", 640, "INVALID"],
+    ["TC-MOCK-1", "scan", 640, "OK", {"invoice_no": "MOCK", "invoice_date": "MOCK", "seller": "MOCK", "client": "MOCK", "net_c": 10000, "vat_c": 700, "gross_c": 10700, "conf_pct": 90}],
+  ],
+  // เพิ่มจากผลตรวจไขว้ใน PLAN-REVIEW.md
+  extra: [
+    ["TC-R1-5", "n10000_v700_g10699_m0", 640, "OK"],
+    ["TC-R3-4", "n10000_v700_g10700_m3", 640, "ALERT"],
+    ["TC-R3-5", "n10000_v700_g10700_m4", 640, "ALERT", {"invoice_no": null, "client": null}],
+    ["TC-PRI-3", "n10000_v700_g10702_m1", 640, "ALERT"],
+    ["TC-PRI-4", "n934579_v65421_g1000002_m0", 640, "ALERT"],
+  ],
+  cases: [
+    ['TC-G5-5', 'โมเดลตอบไม่เป็น JSON', 'FR-10 G5', 'ส่งไฟล์ที่มี `badjson` พร้อมภาพปกติ', '`ERROR` · `data-attempts=3` · ภาพปกติได้ผล'],
+    ['TC-R4-4', 'ยอดที่ mock สร้างไม่ได้', 'FR-08 R1 R4', 'เรียกฟังก์ชันกติกาด้วยยอดรวม 0 · −1 · `null` และยอดย่อยเป็น `null`', '`INVALID` 3 กรณีแรก · ยอดย่อยขาด = `OK` (R1 ไม่คิด)'],
+  ],
+}
