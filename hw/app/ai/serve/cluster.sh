@@ -114,7 +114,7 @@ wait_gpu_free() {   # wait_gpu_free <gpu...> · VLLM::EngineCore ค้างไ
   [ "$FAKE" = 1 ] && return 0
   local i g used busy cores
   for i in $(seq 1 120); do
-    busy=""; cores=$(engine_cores)
+    busy=""; cores=""; [ $# -gt 1 ] && cores=$(engine_cores)   # ขอใบเดียว: EngineCore ที่เห็นเป็นของอีกใบซึ่งยังให้บริการ ห้ามแตะ
     for g in "$@"; do
       used=$(gpu_used_mib "$g"); [ -n "$used" ] && [ "$used" -lt "${GPU_FREE_MIB:-1500}" ] || busy+=" gpu$g=${used:-?}MiB"
     done
@@ -205,7 +205,7 @@ activate_nginx() {  # activate_nginx <c1|c2|c3> · reload เปิดไฟล�
     kill -HUP "$pid"
   else
     port_busy 8080 && { say "พอร์ต 8080 ถูกใช้โดย process อื่น"; return 1; }
-    "$NGINX_BIN" -e "$HW_RESULTS/serving/nginx_error.log" -c "$ACTIVE" 9>&- >&2 || return 1
+    "$NGINX_BIN" -c "$ACTIVE" 9>&- >&2 || return 1
   fi
   for i in $(seq 1 100); do        # worker เก่าอาจยังรับคำขอชั่วครู่หลัง HUP จึงรอให้ตอบแบบใหม่ติดกัน 10 ครั้ง
     if [[ $(health 8080) == *"\"config\":\"$config\""* ]]; then ok=$((ok + 1)); else ok=0; sleep 0.1; fi
@@ -241,7 +241,7 @@ cmd_start() {
   find_tools
   ensure_key
   render_conf "$CODE/$conf" > "$ACTIVE.new"
-  "$NGINX_BIN" -t -q -e "$HW_RESULTS/serving/nginx_error.log" -c "$ACTIVE.new" >&2 || die "$conf ไม่ผ่าน nginx -t"
+  "$NGINX_BIN" -t -q -c "$ACTIVE.new" >&2 || die "$conf ไม่ผ่าน nginx -t"
 
   say "start $config $which · ${#ports[@]} replica · --max-num-seqs $seqs · $model"
   trap 'stop_servers; exit 130' INT TERM
