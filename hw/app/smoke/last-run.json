@@ -1,0 +1,149 @@
+{
+  "base": "http://127.0.0.1:3430",
+  "at": "2026-12-20T03:54:18.269Z",
+  "results": [
+    {
+      "id": "V1",
+      "result": "PASS",
+      "fails": [],
+      "notes": [],
+      "ms": 706
+    },
+    {
+      "id": "V2",
+      "result": "PASS",
+      "fails": [],
+      "notes": [],
+      "ms": 664
+    },
+    {
+      "id": "V3",
+      "result": "PASS",
+      "fails": [],
+      "notes": [],
+      "ms": 684
+    },
+    {
+      "id": "V4",
+      "result": "PASS",
+      "fails": [],
+      "notes": [],
+      "ms": 677
+    },
+    {
+      "id": "V5",
+      "result": "PASS",
+      "fails": [],
+      "notes": [],
+      "ms": 367
+    },
+    {
+      "id": "V6",
+      "result": "PASS",
+      "fails": [],
+      "notes": [],
+      "ms": 677
+    },
+    {
+      "id": "V7",
+      "result": "PASS",
+      "fails": [],
+      "notes": [
+        "ชุด 30 รายการได้สถานะสุดท้ายใน 1.0 วินาที"
+      ],
+      "ms": 1196
+    },
+    {
+      "id": "V8",
+      "result": "PASS",
+      "fails": [],
+      "notes": [],
+      "ms": 1353
+    },
+    {
+      "id": "V9",
+      "result": "PASS",
+      "fails": [],
+      "notes": [
+        "UUUUNUUUUNUUNNNNNNNN"
+      ],
+      "ms": 1037
+    },
+    {
+      "id": "V10",
+      "result": "PASS",
+      "fails": [],
+      "notes": [],
+      "ms": 2565
+    },
+    {
+      "id": "V11",
+      "result": "PASS",
+      "fails": [],
+      "notes": [],
+      "ms": 159
+    },
+    {
+      "id": "V12",
+      "result": "PASS",
+      "fails": [],
+      "notes": [],
+      "ms": 2641
+    },
+    {
+      "id": "V13",
+      "result": "PASS",
+      "fails": [],
+      "notes": [
+        "date,unit,total,ok,warn,alert,invalid,error,ok_rate | 2026-12-20,U1,136,108,26,0,2,0,80.6 | 2026-12-20,U2,13,8,1,1,3,0,80.0"
+      ],
+      "ms": 13148
+    },
+    {
+      "id": "V14",
+      "result": "PASS",
+      "fails": [],
+      "notes": [],
+      "ms": 1016
+    },
+    {
+      "id": "V15",
+      "result": "PASS",
+      "fails": [],
+      "notes": [
+        "30 รายการเสร็จใน 1.3 วินาที",
+        "[{\"upstream\":\"172.19.0.2:8002\",\"state\":\"up\",\"count\":15},{\"upstream\":\"172.19.0.4:8001\",\"state\":\"up\",\"count\":15}]"
+      ],
+      "ms": 1329
+    },
+    {
+      "id": "V16",
+      "result": "PASS",
+      "fails": [],
+      "notes": [
+        "หยุด mock-ai-1 แล้ว 20 รายการเสร็จใน 1.6 วินาที",
+        "telemetry หลังหยุด: [{\"upstream\":\"172.19.0.2:8002\",\"state\":\"down\",\"count\":0},{\"upstream\":\"172.19.0.4:8001\",\"state\":\"up\",\"count\":20}]"
+      ],
+      "ms": 23359
+    },
+    {
+      "id": "V17",
+      "result": "PASS",
+      "fails": [],
+      "notes": [
+        "BUG_MODE=1 R1: TC-R1-3 ต้อง ALERT ได้ OK · TC-R1-4 ต้อง ALERT ได้ OK",
+        "BUG_MODE=1 R2: TC-R2-2 ต้อง WARN ได้ OK",
+        "BUG_MODE=1 R3: TC-R3-3 ต้อง ALERT ได้ WARN",
+        "BUG_MODE=1 R4: ผ่าน"
+      ],
+      "ms": 11815
+    },
+    {
+      "id": "TESTIDS",
+      "result": "PASS",
+      "fails": [],
+      "notes": [],
+      "ms": 141
+    }
+  ]
+}

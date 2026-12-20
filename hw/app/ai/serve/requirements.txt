@@ -1,0 +1,3 @@
+# ติดตั้งบนเครื่องที่เช่า (image pytorch/pytorch:<รุ่น>-cuda12.x-cudnn9-runtime) · vLLM ดึง transformers 5 มาด้วย
+# Qwen3-VL ต้องใช้ vLLM 0.11 ขึ้นไป · โหมดซ้อม FAKE=1 ใช้ fake_vllm.py ซึ่งใช้ไลบรารีมาตรฐานของ Python อย่างเดียว
+vllm>=0.11
