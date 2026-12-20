@@ -1,0 +1,435 @@
+{
+ "started": "2026-12-20T07:31:22.000Z",
+ "minutes": 7,
+ "BUG_MODE": "1",
+ "total": 78,
+ "failed": 9,
+ "rows": [
+  {
+   "id": "TC-AUTH-1",
+   "status": "pass",
+   "seconds": 2
+  },
+  {
+   "id": "TC-AUTH-2",
+   "status": "pass",
+   "seconds": 1.5
+  },
+  {
+   "id": "TC-AUTH-3",
+   "status": "pass",
+   "seconds": 3.5
+  },
+  {
+   "id": "TC-G1-1",
+   "status": "pass",
+   "seconds": 1.5
+  },
+  {
+   "id": "TC-G1-2",
+   "status": "pass",
+   "seconds": 1.6
+  },
+  {
+   "id": "TC-G1-3",
+   "status": "pass",
+   "seconds": 1.7
+  },
+  {
+   "id": "TC-G1-4",
+   "status": "pass",
+   "seconds": 1.6
+  },
+  {
+   "id": "TC-G2-1",
+   "status": "pass",
+   "seconds": 2.2
+  },
+  {
+   "id": "TC-G2-2",
+   "status": "pass",
+   "seconds": 1.8
+  },
+  {
+   "id": "TC-G2-3",
+   "status": "pass",
+   "seconds": 1.7
+  },
+  {
+   "id": "TC-G2-4",
+   "status": "pass",
+   "seconds": 3.9
+  },
+  {
+   "id": "TC-G3-1",
+   "status": "pass",
+   "seconds": 3.7
+  },
+  {
+   "id": "TC-G3-2",
+   "status": "pass",
+   "seconds": 1.6
+  },
+  {
+   "id": "TC-G4-1",
+   "status": "pass",
+   "seconds": 3.5
+  },
+  {
+   "id": "TC-G4-2",
+   "status": "pass",
+   "seconds": 3.5
+  },
+  {
+   "id": "TC-G5-1",
+   "status": "pass",
+   "seconds": 8
+  },
+  {
+   "id": "TC-G5-2",
+   "status": "pass",
+   "seconds": 5.4
+  },
+  {
+   "id": "TC-G5-3",
+   "status": "pass",
+   "seconds": 11.9
+  },
+  {
+   "id": "TC-G5-4",
+   "status": "pass",
+   "seconds": 62.7
+  },
+  {
+   "id": "TC-G6-1",
+   "status": "pass",
+   "seconds": 1.8
+  },
+  {
+   "id": "TC-G6-2",
+   "status": "pass",
+   "seconds": 1.8
+  },
+  {
+   "id": "TC-G6-3",
+   "status": "pass",
+   "seconds": 1.7
+  },
+  {
+   "id": "TC-G6-4",
+   "status": "pass",
+   "seconds": 2
+  },
+  {
+   "id": "TC-G6-5",
+   "status": "pass",
+   "seconds": 2.1
+  },
+  {
+   "id": "TC-G8-1",
+   "status": "pass",
+   "seconds": 3.7
+  },
+  {
+   "id": "TC-G8-2",
+   "status": "pass",
+   "seconds": 3.7
+  },
+  {
+   "id": "TC-G8-3",
+   "status": "pass",
+   "seconds": 3.7
+  },
+  {
+   "id": "TC-G8-4",
+   "status": "pass",
+   "seconds": 3.8
+  },
+  {
+   "id": "TC-G8-5",
+   "status": "pass",
+   "seconds": 3.9
+  },
+  {
+   "id": "TC-G9-1",
+   "status": "pass",
+   "seconds": 8
+  },
+  {
+   "id": "TC-G9-2",
+   "status": "pass",
+   "seconds": 5.6
+  },
+  {
+   "id": "TC-G9-3",
+   "status": "pass",
+   "seconds": 5.6
+  },
+  {
+   "id": "TC-G9-4",
+   "status": "pass",
+   "seconds": 3.7
+  },
+  {
+   "id": "TC-G9-5",
+   "status": "pass",
+   "seconds": 5.6
+  },
+  {
+   "id": "TC-G9-6",
+   "status": "fail",
+   "seconds": 4.5,
+   "step": "`U1` 3 รายการ · `U2` 4 รายการ และค้างในคิว 6",
+   "expected": "ยอดและอัตราถูกทั้ง 2 หน่วยงาน · งานค้างไม่อยู่ใน `total`",
+   "message": "Error: expect(received).toMatchObject(expected)\n- Expected  - 4\n+ Received  + 4\n  Object {\n-   \"alert\": \"red\",\n-   \"nAlert\": \"3\",\n-   \"nOk\": \"1\",\n+   \"alert\": \"none\",\n+   \"nAlert\": \"0\",\n+   \"nOk\": \"4\",\n    \"nWarn\": \"0\",\n-   \"okRate\": \"25.0\",\n+   \"okRate\": \"100.0\",\n    \"total\": \"4\",\n  }",
+   "screenshot": "TC-G9-6.png"
+  },
+  {
+   "id": "TC-G10-1",
+   "status": "pass",
+   "seconds": 6.9
+  },
+  {
+   "id": "TC-G10-2",
+   "status": "pass",
+   "seconds": 3.6
+  },
+  {
+   "id": "TC-G10-3",
+   "status": "pass",
+   "seconds": 6.8
+  },
+  {
+   "id": "TC-G10-4",
+   "status": "pass",
+   "seconds": 13.9
+  },
+  {
+   "id": "TC-G11-1",
+   "status": "fail",
+   "seconds": 6.5,
+   "step": "ดาวน์โหลด CSV ของวันที่มีข้อมูล 2 หน่วยงานครบทุกสถานะ",
+   "expected": "หัวคอลัมน์ตรงลำดับ · มี 2 แถวพอดี ทุกช่องตรงกับ `report-row`",
+   "message": "Error: expect(received).toContain(expected) // indexOf\nExpected substring: \"U1,6,2,1,1,1,1,50.0\"\nReceived string:    \"2026-12-20,U1,6,3,1,0,1,1,75.0\"",
+   "screenshot": "TC-G11-1.png"
+  },
+  {
+   "id": "TC-G12-1",
+   "status": "pass",
+   "seconds": 6.1
+  },
+  {
+   "id": "TC-G12-2",
+   "status": "pass",
+   "seconds": 2.1
+  },
+  {
+   "id": "TC-G12-3",
+   "status": "pass",
+   "seconds": 5.9
+  },
+  {
+   "id": "TC-RES-1",
+   "status": "pass",
+   "seconds": 11.7
+  },
+  {
+   "id": "TC-RES-2",
+   "status": "pass",
+   "seconds": 2.9
+  },
+  {
+   "id": "TC-SUB-1",
+   "status": "pass",
+   "seconds": 2.6
+  },
+  {
+   "id": "TC-SUB-2",
+   "status": "pass",
+   "seconds": 3.5
+  },
+  {
+   "id": "TC-SYS-1",
+   "status": "pass",
+   "seconds": 1.4
+  },
+  {
+   "id": "TC-SYS-2",
+   "status": "pass",
+   "seconds": 1.9
+  },
+  {
+   "id": "TC-SYS-3",
+   "status": "pass",
+   "seconds": 5.6
+  },
+  {
+   "id": "TC-SYS-4",
+   "status": "pass",
+   "seconds": 12.1
+  },
+  {
+   "id": "TC-LB-1",
+   "status": "pass",
+   "seconds": 3.6
+  },
+  {
+   "id": "TC-LB-2",
+   "status": "pass",
+   "seconds": 38
+  },
+  {
+   "id": "TC-LB-3",
+   "status": "pass",
+   "seconds": 21.8
+  },
+  {
+   "id": "TC-SEC-1",
+   "status": "pass",
+   "seconds": 1.5
+  },
+  {
+   "id": "TC-G5-5",
+   "status": "pass",
+   "seconds": 5.5
+  },
+  {
+   "id": "TC-R4-4",
+   "status": "pass",
+   "seconds": 1.4
+  },
+  {
+   "id": "TC-R1-1",
+   "status": "pass",
+   "seconds": 3.5
+  },
+  {
+   "id": "TC-R1-2",
+   "status": "pass",
+   "seconds": 3.5
+  },
+  {
+   "id": "TC-R1-3",
+   "status": "fail",
+   "seconds": 2.3,
+   "step": "ส่ง `n10000_v700_g10702_m0.jpg` ขนาด 640 × 640",
+   "expected": "`ALERT`",
+   "message": "Error: expect(received).toMatchObject(expected)\n- Expected  - 2\n+ Received  + 2\n  Object {\n    \"item\": \"n10000_v700_g10702_m0.jpg\",\n-   \"originalStatus\": \"ALERT\",\n-   \"status\": \"ALERT\",\n+   \"originalStatus\": \"OK\",\n+   \"status\": \"OK\",\n  }",
+   "screenshot": "TC-R1-3.png"
+  },
+  {
+   "id": "TC-R1-4",
+   "status": "fail",
+   "seconds": 2.4,
+   "step": "ส่ง `n10000_v700_g10698_m0.jpg` ขนาด 640 × 640",
+   "expected": "`ALERT`",
+   "message": "Error: expect(received).toMatchObject(expected)\n- Expected  - 2\n+ Received  + 2\n  Object {\n    \"item\": \"n10000_v700_g10698_m0.jpg\",\n-   \"originalStatus\": \"ALERT\",\n-   \"status\": \"ALERT\",\n+   \"originalStatus\": \"OK\",\n+   \"status\": \"OK\",\n  }",
+   "screenshot": "TC-R1-4.png"
+  },
+  {
+   "id": "TC-R2-1",
+   "status": "pass",
+   "seconds": 3.6
+  },
+  {
+   "id": "TC-R2-2",
+   "status": "fail",
+   "seconds": 2.3,
+   "step": "ส่ง `n934579_v65421_g1000000_m0.jpg` ขนาด 640 × 640",
+   "expected": "`WARN`",
+   "message": "Error: expect(received).toMatchObject(expected)\n- Expected  - 2\n+ Received  + 2\n  Object {\n    \"item\": \"n934579_v65421_g1000000_m0.jpg\",\n-   \"originalStatus\": \"WARN\",\n-   \"status\": \"WARN\",\n+   \"originalStatus\": \"OK\",\n+   \"status\": \"OK\",\n  }",
+   "screenshot": "TC-R2-2.png"
+  },
+  {
+   "id": "TC-R2-3",
+   "status": "pass",
+   "seconds": 3.5
+  },
+  {
+   "id": "TC-R3-1",
+   "status": "pass",
+   "seconds": 3.5
+  },
+  {
+   "id": "TC-R3-2",
+   "status": "pass",
+   "seconds": 3.5
+  },
+  {
+   "id": "TC-R3-3",
+   "status": "fail",
+   "seconds": 2.3,
+   "step": "ส่ง `n10000_v700_g10700_m2.jpg` ขนาด 640 × 640",
+   "expected": "`ALERT`",
+   "message": "Error: expect(received).toMatchObject(expected)\n- Expected  - 2\n+ Received  + 2\n  Object {\n    \"item\": \"n10000_v700_g10700_m2.jpg\",\n-   \"originalStatus\": \"ALERT\",\n-   \"status\": \"ALERT\",\n+   \"originalStatus\": \"WARN\",\n+   \"status\": \"WARN\",\n  }",
+   "screenshot": "TC-R3-3.png"
+  },
+  {
+   "id": "TC-R4-1",
+   "status": "pass",
+   "seconds": 3.5
+  },
+  {
+   "id": "TC-R4-2",
+   "status": "pass",
+   "seconds": 3.5
+  },
+  {
+   "id": "TC-R4-3",
+   "status": "pass",
+   "seconds": 3.5
+  },
+  {
+   "id": "TC-PRI-1",
+   "status": "fail",
+   "seconds": 2.3,
+   "step": "ส่ง `n934579_v65421_g1000000_m2.jpg` ขนาด 640 × 640",
+   "expected": "`ALERT`",
+   "message": "Error: expect(received).toMatchObject(expected)\n- Expected  - 2\n+ Received  + 2\n  Object {\n    \"item\": \"n934579_v65421_g1000000_m2.jpg\",\n-   \"originalStatus\": \"ALERT\",\n-   \"status\": \"ALERT\",\n+   \"originalStatus\": \"WARN\",\n+   \"status\": \"WARN\",\n  }",
+   "screenshot": "TC-PRI-1.png"
+  },
+  {
+   "id": "TC-PRI-2",
+   "status": "pass",
+   "seconds": 3.5
+  },
+  {
+   "id": "TC-MOCK-1",
+   "status": "pass",
+   "seconds": 3.5
+  },
+  {
+   "id": "TC-R1-5",
+   "status": "pass",
+   "seconds": 3.5
+  },
+  {
+   "id": "TC-R3-4",
+   "status": "pass",
+   "seconds": 3.5
+  },
+  {
+   "id": "TC-R3-5",
+   "status": "pass",
+   "seconds": 3.5
+  },
+  {
+   "id": "TC-PRI-3",
+   "status": "fail",
+   "seconds": 2.3,
+   "step": "ส่ง `n10000_v700_g10702_m1.jpg` ขนาด 640 × 640",
+   "expected": "`ALERT`",
+   "message": "Error: expect(received).toMatchObject(expected)\n- Expected  - 2\n+ Received  + 2\n  Object {\n    \"item\": \"n10000_v700_g10702_m1.jpg\",\n-   \"originalStatus\": \"ALERT\",\n-   \"status\": \"ALERT\",\n+   \"originalStatus\": \"WARN\",\n+   \"status\": \"WARN\",\n  }",
+   "screenshot": "TC-PRI-3.png"
+  },
+  {
+   "id": "TC-PRI-4",
+   "status": "fail",
+   "seconds": 2.3,
+   "step": "ส่ง `n934579_v65421_g1000002_m0.jpg` ขนาด 640 × 640",
+   "expected": "`ALERT`",
+   "message": "Error: expect(received).toMatchObject(expected)\n- Expected  - 2\n+ Received  + 2\n  Object {\n    \"item\": \"n934579_v65421_g1000002_m0.jpg\",\n-   \"originalStatus\": \"ALERT\",\n-   \"status\": \"ALERT\",\n+   \"originalStatus\": \"WARN\",\n+   \"status\": \"WARN\",\n  }",
+   "screenshot": "TC-PRI-4.png"
+  }
+ ]
+}
