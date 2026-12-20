@@ -1,0 +1,93 @@
+{
+  "tag": "hw-13b-ougysy",
+  "base_model": "Qwen/Qwen3-VL-2B-Instruct",
+  "method": "lora",
+  "seed": 3910826723,
+  "epochs": 8,
+  "batch_size": 8,
+  "learning_rate": 0.0002,
+  "image_size": 1280,
+  "lora_rank": 16,
+  "gpus": 2,
+  "selected_checkpoint": "weights/adapter.tar.gz (epoch 4 · acc_all สูงสุดบน validation 96.0 · val_loss 0.0226)",
+  "lora_alpha": 32,
+  "lora_dropout": 0.05,
+  "lora_target": "Linear ของส่วนภาษา (q/k/v/o_proj · gate/up/down_proj) · visual และ lm_head ไม่ถูกเทรน",
+  "micro_batch_per_gpu": 1,
+  "grad_accum": 4,
+  "warmup_steps": 10,
+  "lr_schedule": "linear warmup แล้ว linear decay ถึง 0",
+  "optimizer": "AdamW (weight_decay 0)",
+  "max_grad_norm": 1.0,
+  "epochs_requested": 8,
+  "stopped_by": "epochs",
+  "optimizer_steps": 424,
+  "steps_per_epoch": 53,
+  "train_max_minutes": 40.0,
+  "max_tokens": 256,
+  "temperature": 0,
+  "prompt": "results/train/prompt.md (ai/common/prompt.py)",
+  "val_metric": "acc_all",
+  "validation": [
+    {
+      "epoch": 1,
+      "step": 53,
+      "val_loss": 0.027473743092268705,
+      "val_metric": 96.0
+    },
+    {
+      "epoch": 2,
+      "step": 106,
+      "val_loss": 0.02467512432485819,
+      "val_metric": 96.0
+    },
+    {
+      "epoch": 3,
+      "step": 159,
+      "val_loss": 0.022777941995300352,
+      "val_metric": 96.0
+    },
+    {
+      "epoch": 4,
+      "step": 212,
+      "val_loss": 0.02263124721357599,
+      "val_metric": 96.0
+    },
+    {
+      "epoch": 5,
+      "step": 265,
+      "val_loss": 0.022753242074977607,
+      "val_metric": 96.0
+    },
+    {
+      "epoch": 6,
+      "step": 318,
+      "val_loss": 0.024475371583830566,
+      "val_metric": 96.0
+    },
+    {
+      "epoch": 7,
+      "step": 371,
+      "val_loss": 0.025798741491744295,
+      "val_metric": 96.0
+    },
+    {
+      "epoch": 8,
+      "step": 424,
+      "val_loss": 0.02769633574062027,
+      "val_metric": 96.0
+    }
+  ],
+  "trainable_params": 17432576,
+  "total_params": 2127532032,
+  "merged_model_dir": "/root/hw/merged",
+  "dataset": "katanaml-org/invoices-donut-data-v1",
+  "dataset_revision": "d2cde298e79c94fb05bc320999deb4b7889b0464",
+  "fake_data": false,
+  "versions": {
+    "torch": "2.8.0+cu128",
+    "transformers": "5.27.1",
+    "peft": "0.22.0"
+  },
+  "gpu": "NVIDIA GeForce RTX 4090"
+}

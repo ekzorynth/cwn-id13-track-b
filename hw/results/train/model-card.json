@@ -1,0 +1,13 @@
+{
+  "tag": "hw-13b-ougysy",
+  "base_model": "Qwen/Qwen3-VL-2B-Instruct",
+  "train_seconds": 844.0,
+  "best_epoch": 4,
+  "files": [
+    {
+      "name": "adapter.tar.gz",
+      "sha256": "6d0aa122ab91643cf089f725b2a3964200d4fe955ed8df79b12007bb37c75b67",
+      "bytes": 64480698
+    }
+  ]
+}
